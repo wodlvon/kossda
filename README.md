@@ -1,1 +1,1 @@
-# KOSSDA 2026 Methods Class Demo repository
+# KOSSDA 2026 Methods Class Demo
